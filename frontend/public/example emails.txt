@@ -1,0 +1,70 @@
+1. High Risk Email (Expected Score: 85-95)
+This email contains urgency, threats, a suspicious link (IP address), and impersonation.
+
+Subject: URGENT: Your account has been suspended!
+
+Content:
+
+text
+
+Dear Valued Customer,
+
+We have detected unusual activity on your account. For your protection, we have temporarily limited access to your sensitive information.
+
+Your account will be permanently suspended within 24 hours unless you verify your identity immediately.
+
+To restore access, please click the link below:
+
+http://192.168.1.100/secure-login/verify
+
+If you do not verify your account within 24 hours, you will lose all your data and funds.
+
+Thank you for your cooperation.
+
+Security Team
+Bank of America
+2. Suspicious Email (Expected Score: 40-60)
+This email tries to lure you with a "reward" but lacks the extreme threats of the first one.
+
+Subject: You have been selected for a special reward!
+
+Content:
+
+text
+
+Congratulations!
+
+You have been randomly selected to receive a free iPhone 15 Pro. This offer is exclusive to your email address.
+
+You have 48 hours to claim your prize before it is given to another winner.
+
+Click here to claim your reward: http://bit.ly/free-gift-voucher
+
+Act now! This opportunity expires soon.
+
+Best regards,
+The Rewards Team
+3. Safe Email (Expected Score: 0-20)
+This is a standard legitimate email with no threats or suspicious links.
+
+Subject: Your order has been shipped
+
+Content:
+
+text
+
+Hi John,
+
+Thank you for your recent purchase from Amazon. Your order #112-4567890 has been shipped and is on its way.
+
+Tracking Number: 1Z999AA10123456784
+Carrier: UPS
+Estimated Delivery: Tuesday, December 28
+
+You can track your package by visiting your account page. If you have any questions, please contact our support team.
+
+Thank you for shopping with us.
+
+The Amazon Team
+ 
+
